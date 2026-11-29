@@ -1,0 +1,9 @@
+{
+  "configProperties": {
+    // This VM's network layer redirects IPv6 (including IPv4-mapped IPv6)
+    // connections to the egress proxy, which breaks the vstest testhost's
+    // loopback connection to vstest.console. Disabling IPv6 forces plain
+    // IPv4 loopback sockets so the test host can connect.
+    "System.Net.DisableIPv6": true
+  }
+}
